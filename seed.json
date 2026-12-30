@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Antigua a pie",
+    "detail": "3 h · Patios y plazas",
+    "price": 120,
+    "zone": "Antigua Guatemala"
+  },
+  {
+    "name": "Lago de Atitlán",
+    "detail": "4 h · Paseo en lancha",
+    "price": 180,
+    "zone": "Panajachel"
+  },
+  {
+    "name": "Tikal con guía",
+    "detail": "6 h · Historia y naturaleza",
+    "price": 250,
+    "zone": "Flores"
+  },
+  {
+    "name": "Taller de textiles",
+    "detail": "3 h · Tejido en telar",
+    "price": 95,
+    "zone": "San Juan La Laguna"
+  },
+  {
+    "name": "Mercado de Chichi",
+    "detail": "5 h · Gastronomía local",
+    "price": 65,
+    "zone": "Chichicastenango"
+  },
+  {
+    "name": "Ruta del café",
+    "detail": "4 h · Recorrido y cata",
+    "price": 350,
+    "zone": "San Juan del Obispo"
+  }
+]

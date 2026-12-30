@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "paseo-gt",
+    "name": "Paseo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.paseogt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.paseogt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
